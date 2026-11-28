@@ -1,4 +1,4 @@
-**언어:** [English](README.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | 한국어
+**언어:** [English](README.md) | [Español](README.es.md) | [中文](README.zh.md) | [日本語](README.ja.md) | 한국어
 
 # 이기적 유전자는 벌거벗었다
 
