@@ -1,4 +1,4 @@
-**言語:** [English](README.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | 日本語
+**言語:** [English](README.md) | [Español](README.es.md) | [中文](README.zh.md) | 日本語 | [한국어](README.ko.md)
 
 # 利己的な遺伝子は裸の王様である
 
