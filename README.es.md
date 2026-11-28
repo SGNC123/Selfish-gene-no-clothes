@@ -142,5 +142,3 @@ Esta secuencia fue diseñada y verificada en **Modo IA de Google** y en **Gemini
 **Siguiente paso:** Después del *Prompt* 16, quédate en el mismo chat y pon a prueba preguntas abiertas como '¿Cómo evolucionan las abejas obreras estériles?', uno de los enigmas evolutivos clásicos utilizados para justificar la metáfora del 'gen egoísta'. La IA también puede utilizarse para seguir explorando la biogeografía, la adaptación y el registro fósil utilizando el modelo de Selección Natural de Darwin.
 
 *(Nota: Dado que sus datos de entrenamiento están fuertemente inclinados hacia la biología convencional, la IA puede volver a la retórica centrada en los genes durante las preguntas abiertas, a menos que se le recuerde atenerse a los mecanismos físicos).*
-
-```
