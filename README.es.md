@@ -143,3 +143,4 @@ Esta secuencia fue diseñada y verificada en **Modo IA de Google** y en **Gemini
 
 *(Nota: Dado que sus datos de entrenamiento están fuertemente inclinados hacia la biología convencional, la IA puede volver a la retórica centrada en los genes durante las preguntas abiertas, a menos que se le recuerde atenerse a los mecanismos físicos).*
 
+```
