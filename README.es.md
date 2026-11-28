@@ -1,4 +1,4 @@
-**Idioma:** [English](README.md) | Español
+**Idioma:** [English](README.md) | Español | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 # El gen egoísta está desnudo
 
