@@ -143,6 +143,6 @@ This sequence was designed and verified on **Google AI Mode** and standalone **G
 ---
 
 **Next Step:**
-After Prompt 16, stay in the same chat and test open-ended questions such as *"How do sterile worker bees evolve?"*, one of the classic evolutionary puzzles used to justify the 'selfish gene' metaphor. The Al can also be used to further explore biogeography, adaptation, and the fossil record using Darwin's model of Natural Selection.
+After Prompt 16, stay in the same chat and test open-ended questions such as 'How do sterile worker bees evolve?', one of the classic evolutionary puzzles used to justify the 'selfish gene' metaphor. The AI can also be used to further explore biogeography, adaptation, and the fossil record using Darwin's model of Natural Selection.
 
 ```
