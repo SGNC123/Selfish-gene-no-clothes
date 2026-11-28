@@ -4,7 +4,7 @@
 
 When we look at a finished biological trait today, without seeing the millions of simpler ancestors and dead ends that were filtered out along the way, it is easy to fall into the illusion that a single gene acted like a clever strategist to solve a survival problem, an idea popularized by the 'Selfish Gene' metaphor. In reality, DNA is a passive chemical blueprint — it is the external environment that does 100% of the active filtering, in a model proposed by Darwin known as Natural Selection.
 
-Open a fresh AI window, sequentially copy and paste each of the 16 prompts below, and run an experiment to see how the  'Selfish Gene' metaphor holds up under plain physical logic, and how afterward you can explore Darwin's original model free of gene-centric rhetoric.
+Open a fresh Al window, sequentially copy and paste each of the 16 prompts below, and run an experiment to see how the 'Selfish Gene' metaphor holds up under simple physical logic. Afterward, you can continue in the chat to explore Darwin's model of Natural Selection free of gene-centric rhetoric.
 
 **Note:** For the best and fastest experience, open google.com in a fresh browser window (or an Incognito tab), click the AI Mode button on the search bar, and copy and paste each numbered prompt (including its `>>>[1/16]` tag) sequentially using the default settings.
 
@@ -104,7 +104,7 @@ This sequence was designed and verified on **Google AI Mode** and standalone **G
 
 ### SECTION 12: Intragenomic Parasitism vs. Organismal Adaptation
 
-> `>>>[12/16]` A good scientific metaphor makes a physical mechanism easier to understand without distorting reality—like describing an enzyme and its target as a 'lock and key.' While rare rogue stretches of DNA can act like tiny internal parasites by copying themselves inside a cell, stretching that 'selfish' label to explain whole organisms and cooperative behavior is biologically inaccurate. Even when a mother expends her own energy to produce breast milk for her infant, the casein gene is still under environmental selection because it is passively expressed in the mother due to hormonal factors, while the environment selects for well-nourished infants who carry a silent copy of the gene. By treating inert DNA molecules as active, goal-driven strategists, isn't 'The Selfish Gene' promoting a false metaphor that misleads the public about where the real selective power lies?
+> `>>>[12/16]` A good scientific metaphor makes a physical mechanism easier to understand without distorting reality—like describing an enzyme and its target as a 'lock and key.' While rare rogue stretches of DNA can act like tiny internal parasites by copying themselves inside a cell, stretching that 'selfish' label to explain whole organisms and cooperative behavior is biologically inaccurate. For example, even when a mother expends her own energy to produce breast milk for her infant, the casein gene is not driving the behavior; rather, it is passively expressed in the mother due to hormonal stimulation, while the environment selects for well-nourished infants who carry a silent copy of the gene. By treating inert DNA molecules as active, goal-driven strategists, isn't 'The Selfish Gene' promoting a false metaphor that misleads the public about where the real selective power lies?
 
 **EXPECT:** The AI will grant that treating a passive chemical recipe as a goal-oriented strategy misleads biophysics.
 
@@ -142,6 +142,7 @@ This sequence was designed and verified on **Google AI Mode** and standalone **G
 
 ---
 
-**Next Step:** Once you finish Prompt 16, stay in the same chat and ask an open-ended question of your own (for example, "How do sterile worker bees evolve?") to explore evolutionary topics without gene-centric rhetoric.
+**Next Step:**
+After Prompt 16, stay in the same chat and test open-ended questions such as *"How do sterile worker bees evolve?"*, one of the classic evolutionary puzzles used to justify the 'selfish gene' metaphor. The Al can also be used to further explore biogeography, adaptation, and the fossil record using Darwin's model of Natural Selection.
 
 ```
