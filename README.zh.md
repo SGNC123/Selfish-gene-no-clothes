@@ -1,4 +1,4 @@
-**语言:** [English](README.md) | [Español](README.es.md) | 中文
+**语言:** [English](README.md) | [Español](README.es.md) | 中文 | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 # 自私的基因没有穿衣服
 
