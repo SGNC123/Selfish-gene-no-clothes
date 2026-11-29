@@ -2,6 +2,8 @@
 
 # El gen egoísta está desnudo
 
+### Introducción: La ilusión del Gen Egoísta
+
 Cuando observamos hoy un rasgo biológico terminado, sin ver los millones de ancestros más simples y callejones sin salida que fueron filtrados en el camino, es fácil caer en la ilusión de que un solo gen actuó como un estratega astuto para resolver un problema de supervivencia, una idea popularizada por la metáfora del 'gen egoísta'. En realidad, el ADN es un plano químico pasivo: es el entorno externo el que realiza el 100 % del filtrado activo, en un modelo propuesto por Darwin conocido como selección natural.
 
 Abre una nueva ventana de IA, copia y pega secuencialmente cada uno de los 16 *prompts* a continuación y realiza un experimento para comprobar cómo se sostiene la metáfora del 'gen egoísta' bajo una lógica física simple. Después, puedes continuar en el chat para explorar el modelo de Selección Natural de Darwin libre de retórica centrada en los genes.
@@ -139,4 +141,10 @@ Esta secuencia fue diseñada y verificada en **Modo IA de Google** y en **Gemini
 
 **ESPERADO:** La IA abandonará la retórica centrada en los genes y ofrecerá un respaldo en lenguaje sencillo al modelo de Darwin.
 
-**Siguiente paso:** Después del *Prompt* 16, quédate en el mismo chat y pregunta: '¿Cómo evolucionan las abejas obreras estériles?', uno de los enigmas evolutivos clásicos utilizados para justificar la metáfora del 'gen egoísta'. Tras dejar atrás el enfoque centrado en los genes, la IA lo explicará directamente mediante el modelo de selección a nivel de colonia de Darwin y te sugerirá nuevos temas para seguir explorando.
+### Conclusión
+Debido a su entrenamiento, los sistemas de IA suelen recurrir por defecto a explicaciones centradas en los genes cuando se les hacen preguntas sobre la evolución. Sin embargo, una vez que comprendes la ilusión del Gen Egoísta, puedes pedirle al sistema que evite el enfoque genocentrista y aplique la Selección Natural de Darwin para explorar temas como:
+* Las abejas obreras estériles (selección familiar / de toda la colonia)
+* Las colas de los pavos reales (selección sexual)
+* Los órganos complejos (cambio gradual)
+* El registro fósil (especies extintas)
+* La especiación y la biogeografía insular (los pinzones de Darwin)
