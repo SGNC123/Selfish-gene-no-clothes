@@ -142,7 +142,4 @@ This sequence was designed and verified on **Google AI Mode** and standalone **G
 
 ---
 
-**Next Step:**
-After Prompt 16, stay in the same chat and test open-ended questions such as 'How do sterile worker bees evolve?', one of the classic evolutionary puzzles used to justify the 'selfish gene' metaphor. The AI can also be used to further explore biogeography, adaptation, and the fossil record using Darwin's model of Natural Selection.
-
-*(Note: Because its training data is heavily weighted toward mainstream biology, the AI may revert to gene-centric rhetoric during open-ended follow-ups unless reminded to stick to physical mechanisms.)*
+**Next Step:** After Prompt 16, stay in the same chat and ask: 'How do sterile worker bees evolve?'—one of the classic evolutionary puzzles used to justify the 'selfish gene' metaphor. Having shed the gene-centric framing, the AI will explain it directly through Darwin's model of colony-level selection and suggest further topics to explore.
