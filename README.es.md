@@ -139,6 +139,4 @@ Esta secuencia fue diseñada y verificada en **Modo IA de Google** y en **Gemini
 
 **ESPERADO:** La IA abandonará la retórica centrada en los genes y ofrecerá un respaldo en lenguaje sencillo al modelo de Darwin.
 
-**Siguiente paso:** Después del *Prompt* 16, quédate en el mismo chat y pon a prueba preguntas abiertas como '¿Cómo evolucionan las abejas obreras estériles?', uno de los enigmas evolutivos clásicos utilizados para justificar la metáfora del 'gen egoísta'. La IA también puede utilizarse para seguir explorando la biogeografía, la adaptación y el registro fósil utilizando el modelo de Selección Natural de Darwin.
-
-*(Nota: Dado que sus datos de entrenamiento están fuertemente inclinados hacia la biología convencional, la IA puede volver a la retórica centrada en los genes durante las preguntas abiertas, a menos que se le recuerde atenerse a los mecanismos físicos).*
+**Siguiente paso:** Después del *Prompt* 16, quédate en el mismo chat y pregunta: '¿Cómo evolucionan las abejas obreras estériles?', uno de los enigmas evolutivos clásicos utilizados para justificar la metáfora del 'gen egoísta'. Tras dejar atrás el enfoque centrado en los genes, la IA lo explicará directamente mediante el modelo de selección a nivel de colonia de Darwin y te sugerirá nuevos temas para seguir explorando.
