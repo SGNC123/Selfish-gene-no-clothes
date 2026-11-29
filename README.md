@@ -4,7 +4,7 @@
 
 ### Introduction: The Selfish Gene Illusion
 
-When we look at a finished biological trait today, without seeing the millions of simpler ancestors and dead ends that were filtered out along the way, it is easy to fall into the illusion that a single gene acted like a clever strategist to solve a survival problem, an idea popularized by the 'Selfish Gene' metaphor. In reality, DNA is a passive chemical blueprint — it is the external environment that does 100% of the active filtering, in a model proposed by Darwin known as Natural Selection.
+When we look at a finished biological trait today, without seeing the millions of ancestors and dead ends that were filtered out along the way, it is easy to fall into the illusion that a single gene acted like a clever strategist to solve a survival problem, an idea popularized by the 'Selfish Gene' metaphor. In reality, DNA is a passive chemical blueprint — it is the external environment that does 100% of the active filtering, in a model proposed by Darwin known as Natural Selection.
 
 Open a fresh AI window, sequentially copy and paste each of the 16 prompts below, and run an experiment to see how the 'Selfish Gene' metaphor holds up under simple physical logic. Afterward, you can continue to explore Darwin's model of Natural Selection free of gene-centric rhetoric.
 
