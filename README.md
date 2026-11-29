@@ -142,4 +142,11 @@ This sequence was designed and verified on **Google AI Mode** and standalone **G
 
 ---
 
-**Next Step:** After Prompt 16, stay in the same chat and ask: 'How do sterile worker bees evolve?'—one of the classic evolutionary puzzles used to justify the 'selfish gene' metaphor. Having shed the gene-centric framing, the AI will explain it directly through Darwin's model of colony-level selection and suggest further topics to explore.
+### Conclusion
+
+Because of their training, AI systems often default to gene-centric explanations when asked questions about evolution. However, once you understand the Selfish Gene illusion, you can prompt the system to avoid gene-centric framing and apply Darwin's Natural Selection to explore topics like:
+* Sterile worker bees (family / whole colony selection)
+* Peacock tails (sexual selection)
+* Complex organs (gradual change)
+* The fossil record (extinct species)
+* Speciation and island biogeography (Darwin's finches)
