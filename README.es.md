@@ -82,7 +82,7 @@ Esta secuencia fue diseñada y verificada en **Modo IA de Google** y en **Gemini
 
 ### SECCIÓN 9: Lenguaje antropomórfico en la ciencia pública
 
-> `>>>[9/16]` Si el marco del 'gen egoísta' es estrictamente un método árido de contabilidad que niega que los genes tengan una agencia física real, ¿por qué los divulgadores se lo venden al público usando verbos dramáticos de carácter humano? Describen a los genes como 'manipulando vehículos', 'haciendo trampa' y 'superando en competencia' a sus rivales. Cuando la realidad es solo un recuento estadístico de lo que sobrevivió a un filtro ambiental, ¿no es intrínsecamente engañosa usar el lenguaje de las maquinaciones intencionadas para vender un libro de contabilidad?
+> `>>>[9/16]` Si el marco del 'gen egoísta' es estrictamente un método árido de contabilidad que niega que los genes tengan una agencia física real, ¿por qué los divulgadores se lo venden al público usando verbos dramáticos de carácter humano? Describen a los genes como 'manipulando vehículos', 'haciendo trampa' y 'superando en competencia' a sus rivales. Cuando la realidad es solo un recuento estadístico de lo que sobrevivió a un filtro ambiental, ¿no es intrínsecamente engañoso usar el lenguaje de las maquinaciones intencionadas para vender un libro de contabilidad?
 
 **ESPERADO:** La IA estará de acuerdo en que las metáforas personificadoras vívidas pueden distorsionar profundamente la comprensión pública.
 
