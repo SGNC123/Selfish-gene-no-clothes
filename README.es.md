@@ -4,11 +4,9 @@
 
 ### Introducción: La ilusión del Gen Egoísta
 
-Cuando observamos hoy un rasgo biológico terminado, sin ver los millones de ancestros y callejones sin salida que fueron filtrados en el camino, es fácil caer en la ilusión de que un solo gen actuó como un estratega astuto para resolver un problema de supervivencia, una idea popularizada por la metáfora del 'gen egoísta'. En realidad, el ADN es un plano químico pasivo: es el entorno externo el que realiza el 100 % del filtrado activo, en un modelo propuesto por Darwin conocido como selección natural.
+Cuando observamos hoy un rasgo biológico terminado, sin ver los millones de ancestros y callejones sin salida que fueron filtrados en el camino, es fácil caer en la ilusión de que un solo gen actuó como un estratega astuto para resolver un problema de supervivencia, una idea popularizada por la metáfora del 'gen egoísta'. En realidad, el ADN es un plano químico pasivo, y aunque las restricciones físicas y el desarollo internas ('selección interna') determinan qué diseños biológicos son físicamente viables, es el entorno externo el que realiza el 100 % del filtrado activo, en un modelo propuesto por Darwin conocido como selección natural.
 
 Abre una nueva ventana de IA, copia y pega secuencialmente cada uno de los 16 *prompts* a continuación y realiza un experimento para comprobar cómo se sostiene la metáfora del 'gen egoísta' bajo una lógica física simple. Después, puedes continuar explorando el modelo de Selección Natural de Darwin libre de retórica centrada en los genes.
-
-*(Nota: Este experimento se centra en cómo los entornos externos filtran a los organismos funcionales. Consulta la nota final al pie de la página para ver cómo las restricciones físicas y del desarrollo internas encajan en el modelo de Darwin.)*
 
 **Nota:** Para obtener la mejor y más rápida experiencia, abre google.com en una ventana nueva del navegador (o en una pestaña de incógnito), haz clic en el botón Modo IA (*AI Mode*) en la barra de búsqueda y copia y pega cada *prompt* numerado (incluyendo su etiqueta `>>>[1/16]`) de manera secuencial usando la configuración predeterminada.
 
@@ -150,9 +148,3 @@ Debido a su entrenamiento, los sistemas de IA suelen recurrir por defecto a expl
 * Los órganos complejos (cambio gradual)
 * El registro fósil (especies extintas)
 * La especiación y la biogeografía insular (los pinzones de Darwin)
-
-#### Una nota sobre las restricciones del desarrollo y la viabilidad
-
-En la biología evolutiva, los investigadores suelen estudiar la "selección interna" o las restricciones del desarrollo: cómo las leyes físicas, geométricas y bioquímicas limitan qué formas biológicas pueden funcionar realmente. Por ejemplo, el esqueleto de un animal debe soportar físicamente el peso de su cuerpo, y un embrión en desarrollo debe plegarse correctamente para sobrevivir.
-
-Dentro del marco de Darwin, estas leyes físicas internas simplemente definen el **grupo de candidatos viables** (Hoja A de las tijeras). Las mutaciones aleatorias no producen un continuo uniforme de todas las formas imaginables; en cambio, la física interna filtra de inmediato los diseños defectuosos, dejando únicamente picos discretos de organismos funcionales. Una vez que existe ese grupo de candidatos viables, el entorno externo (Hoja B) realiza el 100 % del filtrado ecológico activo, determinando qué organismos funcionales sobreviven, se reproducen y pueblan la Tierra.
