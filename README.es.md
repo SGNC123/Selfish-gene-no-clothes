@@ -8,6 +8,8 @@ Cuando observamos hoy un rasgo biológico terminado, sin ver los millones de anc
 
 Abre una nueva ventana de IA, copia y pega secuencialmente cada uno de los 16 *prompts* a continuación y realiza un experimento para comprobar cómo se sostiene la metáfora del 'gen egoísta' bajo una lógica física simple. Después, puedes continuar explorando el modelo de Selección Natural de Darwin libre de retórica centrada en los genes.
 
+*(Nota: Este experimento se centra en cómo los entornos externos filtran a los organismos funcionales. Consulta la nota final al pie de la página para ver cómo las restricciones físicas y del desarrollo internas encajan en el modelo de Darwin.)*
+
 **Nota:** Para obtener la mejor y más rápida experiencia, abre google.com en una ventana nueva del navegador (o en una pestaña de incógnito), haz clic en el botón Modo IA (*AI Mode*) en la barra de búsqueda y copia y pega cada *prompt* numerado (incluyendo su etiqueta `>>>[1/16]`) de manera secuencial usando la configuración predeterminada.
 
 **Consejo para móviles:** En teléfonos Android (o en iPhone con un gestor de portapapeles), puedes copiar los 16 *prompts* en bloque al historial de tu portapapeles desde el principio; los números `>>>[1/16]`-`>>>[16/16]` facilitan identificar y pegar cada *prompt* en orden sin tener que cambiar de pestaña.
@@ -148,3 +150,9 @@ Debido a su entrenamiento, los sistemas de IA suelen recurrir por defecto a expl
 * Los órganos complejos (cambio gradual)
 * El registro fósil (especies extintas)
 * La especiación y la biogeografía insular (los pinzones de Darwin)
+
+#### Una nota sobre las restricciones del desarrollo y la viabilidad
+
+En la biología evolutiva, los investigadores suelen estudiar la "selección interna" o las restricciones del desarrollo: cómo las leyes físicas, geométricas y bioquímicas limitan qué formas biológicas pueden funcionar realmente. Por ejemplo, el esqueleto de un animal debe soportar físicamente el peso de su cuerpo, y un embrión en desarrollo debe plegarse correctamente para sobrevivir.
+
+Dentro del marco de Darwin, estas leyes físicas internas simplemente definen el **grupo de candidatos viables** (Hoja A de las tijeras). Las mutaciones aleatorias no producen un continuo uniforme de todas las formas imaginables; en cambio, la física interna filtra de inmediato los diseños defectuosos, dejando únicamente picos discretos de organismos funcionales. Una vez que existe ese grupo de candidatos viables, el entorno externo (Hoja B) realiza el 100 % del filtrado ecológico activo, determinando qué organismos funcionales sobreviven, se reproducen y pueblan la Tierra.
