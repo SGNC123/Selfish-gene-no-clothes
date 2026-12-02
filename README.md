@@ -8,6 +8,8 @@ When we look at a finished biological trait today, without seeing the millions o
 
 Open a fresh AI window, sequentially copy and paste each of the 16 prompts below, and run an experiment to see how the 'Selfish Gene' metaphor holds up under simple physical logic. Afterward, you can continue to explore Darwin's model of Natural Selection free of gene-centric rhetoric.
 
+*(Note: This experiment focuses on how external environments filter functional organisms. See the closing note at the bottom for how internal physical and developmental constraints fit into Darwin's model.)*
+
 **Note:** For the best and fastest experience, open google.com in a fresh browser window (or an Incognito tab), click the AI Mode button on the search bar, and copy and paste each numbered prompt (including its `>>>[1/16]` tag) sequentially using the default settings.
 
 **Mobile Tip:** On Android phones (or iPhones with a clipboard manager), you can batch-copy all 16 prompts into your keyboard's clipboard history upfront—the `>>>[1/16]`-`>>>[16/16]` numbers make it easy to spot and paste each prompt in order without switching tabs.
@@ -152,3 +154,9 @@ Because of their training, AI systems often default to gene-centric explanations
 * Complex organs (gradual change)
 * The fossil record (extinct species)
 * Speciation and island biogeography (Darwin's finches)
+
+#### A Note on Developmental Constraints and Viability
+
+In evolutionary biology, researchers often study "internal selection" or developmental constraints—how physical, geometric, and biochemical laws limit which biological forms can actually function. For example, an animal's skeleton must physically support its body weight, and a developing embryo must fold properly to survive.
+
+Within Darwin's framework, these internal physical laws simply define the **viable applicant pool** (Blade A of the scissors). Random mutations do not produce a smooth continuum of every imaginable shape; instead, internal physics filters out broken designs immediately, leaving only discrete peaks of functional organisms. Once that viable applicant pool exists, the external environment (Blade B) does 100% of the active ecological filtering—determining which functional organisms survive, reproduce, and populate the Earth.
